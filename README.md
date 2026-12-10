@@ -1,96 +1,83 @@
+<!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
-  <img height="200" src="https://raw.githubusercontent.com/sm-sarwar/sm-sarwar/refs/heads/main/Black%20and%20Yellow%20Web%20Developer%20LinkedIn%20Banner%20(1).png"  />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Saif%20Mohammad%20Sarwar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Frontend%20Developer%20%7C%20React%20Enthusiast&descSize=20&descAlignY=58" alt="header" />
+
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=F7C948&center=true&vCenter=true&width=640&lines=Hi+%F0%9F%91%8B+I'm+Saif;Crafting+beautiful+%26+responsive+web+experiences;Currently+leveling+up+in+Advanced+React+%E2%9A%9B%EF%B8%8F;Code.+Learn.+Travel.+Repeat.+%E2%9C%88%EF%B8%8F" alt="Typing SVG" />
+  </a>
+
+  <br/>
+
+  <img src="https://komarev.com/ghpvc/?username=sm-sarwar&label=Profile%20Views&color=f7c948&style=for-the-badge" alt="profile views" />
+  <img src="https://img.shields.io/badge/Open%20to-Opportunities-22c55e?style=for-the-badge" alt="open to work" />
 </div>
 
-###
+<br/>
 
-<h2 align="center">Hi 👋 It's me , Saif Mohammad Sarwar</h2>
+## 👨‍💻 About Me
 
-###
+I'm a passionate **Frontend Developer** honing my skills in **React** and modern web technologies, with the goal of growing into a **Senior Frontend Developer**.
 
-<h3 align="center">👨‍💻 Frontend Developer | Crafting beautiful & responsive web experiences</h3>
+| | |
+|---|---|
+| 🌱 **Currently Learning** | Advanced React concepts, state management & frontend performance optimization |
+| 🎯 **Goal** | Deliver user-friendly, visually stunning and efficient web applications |
+| ✈️ **Fun Fact** | When I'm not coding, I love exploring new places and soaking in different cultures |
 
-###
+> 💡 **Learning Philosophy:** *Code. Learn. Travel. Repeat.*
 
-<h3 align="left">About Me 👨‍💻</h3>
+<br/>
 
-###
+## 🛠️ Tech Stack
 
-<h3 align="center"></h3>
-
-###
-
-<p align="left">I'm a passionate Frontend Developer currently honing my skills in React and modern web technologies. My ultimate goal is to become a Senior Frontend Developer by 2025.</p>
-
-###
-
-<p align="left">🌱 Currently Learning: Advanced React concepts, state management, and frontend performance optimization.<br>🎯 Goal: Deliver user-friendly, visually stunning, and efficient web applications.<br>✈️ Fun Fact: When I’m not coding, I love exploring new places and soaking in different cultures.</p>
-
-###
-
-<h3 align="left">📚 Learning Philosophy</h3>
-
-###
-
-<p align="left">Code. Learn. Travel. Repeat.</p>
-
-###
-
-<h3 align="left">I code with</h3>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mongodb" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=express" height="40" alt="express logo"  />
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,express,mongodb,firebase,git,github,vscode&perline=6" alt="tech stack" />
 </div>
 
-###
+<br/>
 
-<h4 align="left">Social Links</h4>
+## 📊 GitHub Stats
 
-###
+<div align="center">
+  <img height="180" src="./profile-summary-card-output/dracula/3-stats.svg" alt="GitHub stats" />
+  <img height="180" src="./profile-summary-card-output/dracula/2-most-commit-language.svg" alt="Most commit language" />
+  <br/>
+  <img height="180" src="./profile-summary-card-output/dracula/1-repos-per-language.svg" alt="Repos per language" />
+  <img height="180" src="./profile-summary-card-output/dracula/4-productive-time.svg" alt="Productive time" />
+</div>
 
-<div align="left">
+<br/>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sm-sarwar/sm-sarwar/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sm-sarwar/sm-sarwar/output/snake.svg" />
+    <img alt="Snake animation" src="https://raw.githubusercontent.com/sm-sarwar/sm-sarwar/output/snake.svg" />
+  </picture>
+</div>
+
+<br/>
+
+## 🤝 Let's Connect
+
+<div align="center">
   <a href="https://www.linkedin.com/in/saif-sarwar-737170264/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://www.facebook.com/saif.m.sarwar" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/facebook/default.svg" width="52" height="40" alt="facebook logo"  />
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
   </a>
-  <a href="saifsarwar404@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
+  <a href="mailto:saifsarwar404@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </div>
 
-###
-
-<h4 align="left">My stats</h4>
-
-###
+<br/>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sm-sarwar&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sm-sarwar&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
+  <i>⭐ If you like my work, drop a star on my repos — it keeps me going!</i>
 </div>
 
-###
-
-<img src="https://raw.githubusercontent.com/sm-sarwar/sm-sarwar/output/snake.svg" alt="Snake animation" />
-
-###
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="footer" />
