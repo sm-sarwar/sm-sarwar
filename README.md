@@ -1,14 +1,7 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Saif%20Mohammad%20Sarwar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20Next.js%20%26%20Node.js&descSize=20&descAlignY=58" alt="header" />
-
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=F7C948&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Saif;Full+Stack+Developer+%F0%9F%9A%80;Building+with+Next.js+%2B+TypeScript+%2B+Node.js;Code.+Learn.+Travel.+Repeat.+%E2%9C%88%EF%B8%8F" alt="Typing SVG" />
-  </a>
-
+  <img width="100%" src="https://raw.githubusercontent.com/sm-sarwar/sm-sarwar/main/assets/header.svg" alt="Saif Mohammad Sarwar - Full Stack Developer" />
   <br/>
-
-  <img src="https://komarev.com/ghpvc/?username=sm-sarwar&label=Profile%20Views&color=f7c948&style=for-the-badge" alt="profile views" />
   <img src="https://img.shields.io/badge/Open%20to-Opportunities-22c55e?style=for-the-badge" alt="open to work" />
 </div>
 
@@ -106,4 +99,4 @@ I'm a passionate **Full Stack Developer** who loves building complete web applic
   <i>⭐ If you like my work, drop a star on my repos. It keeps me going!</i>
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="footer" />
+<img width="100%" src="https://raw.githubusercontent.com/sm-sarwar/sm-sarwar/main/assets/footer.svg" alt="footer" />
