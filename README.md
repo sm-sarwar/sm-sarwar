@@ -9,7 +9,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a passionate **Full Stack Developer** who loves building complete web applications, from pixel-perfect interfaces to scalable backends. I'm growing every day with the goal of becoming a **Senior Full Stack Developer**.
+I'm a passionate **Full Stack Engineer** who loves building complete web applications, from pixel-perfect interfaces to scalable backends. I'm growing every day with the goal of becoming a **Senior Full Stack Engineer**.
 
 | | |
 |---|---|
